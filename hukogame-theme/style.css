@@ -1,0 +1,32 @@
+/*
+Theme Name: HUKO Game Theme
+Theme URI: http://example.com
+Author: Your Name
+Author URI: http://example.com
+Description: A minimalist black/white theme for HUKO GAME.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tags: minimalist, black, white, responsive
+*/
+
+body {
+    background-color: #fff;
+    color: #222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #111;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+a {
+    color: #333;
+}
+
+/* Add other styles as necessary */
